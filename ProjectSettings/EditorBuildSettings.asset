@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/_Numeville/Scenes/Home.unity
+    guid: ecce1da10a6aa7b4b8e794745b1bbdf0
+  - enabled: 1
+    path: Assets/_Numeville/Scenes/Jeu.unity
+    guid: df41d0fccf5486048a043912d1788ab8
+  - enabled: 1
+    path: Assets/_Numeville/Scenes/MiniJeu.unity
+    guid: 93d0c96c9ef7aeb45b562dd5bf4ba192
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

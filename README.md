@@ -55,8 +55,7 @@ Vérifiez la sortie de `git status` avant `git add`. Ensuite, ouvrez la pull req
 Les tâches sont dans le projet GitHub « Numéville – Alpha » (onglet Projects du dépôt).
 
 - Quand vous commencez une tâche, passez sa carte en **En cours**.
-- Quand la pull request est ouverte, passez la carte en **À tester**.
-- Dans la description de la pull request, écrivez `Closes #<numéro>` (le numéro est en haut de la carte, par exemple `Closes #4`). Au merge, l'issue se ferme et la carte passe en **Fait** toute seule.
+- Dans la description de la pull request, écrivez `Closes #<numéro>` (le numéro est en haut de la carte, par exemple `Closes #4`). La carte passe alors en **À tester**, puis en **Fait** au merge, toute seule.
 
 ## Sur les PC de l'école
 

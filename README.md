@@ -50,6 +50,13 @@ git push -u origin feature/ma-tache
 
 Vérifiez la sortie de `git status` avant `git add`. Ensuite, ouvrez la pull request sur GitHub et demandez une relecture. Après le merge, revenez sur `main` avec `git checkout main` puis `git pull`.
 
+## Kanban et pull requests
+
+Les tâches sont dans le projet GitHub « Numéville – Alpha » (onglet Projects du dépôt).
+
+- Quand vous commencez une tâche, passez sa carte en **En cours**.
+- Dans la description de la pull request, écrivez `Closes #<numéro>` (le numéro est en haut de la carte, par exemple `Closes #4`). La carte passe alors en **À tester**, puis en **Fait** au merge, toute seule.
+
 ## Sur les PC de l'école
 
 - Unity y est en 6000.3.23f1, le projet en 6000.3.24f1 : si Unity propose de changer de version, acceptez.
